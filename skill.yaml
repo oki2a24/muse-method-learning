@@ -1,0 +1,5 @@
+name: "method_learning"
+title: "Method learning when stuck"
+description: "When a task stalls or the result does not fit, reuse a recorded method or search outside, get the user's confirmation before using a new method, and record what worked in the method ledger."
+category: "Work and knowledge"
+include_in_prompt: true
